@@ -1,0 +1,1 @@
+{"name":"esp32-mqtt-cloud","version":"1.0.0","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=20"},"dependencies":{"express":"^4.21.2","mqtt":"^5.10.4","pg":"^8.13.1","dotenv":"^16.4.5"}}
